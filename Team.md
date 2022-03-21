@@ -7,7 +7,7 @@
 - What would you like to learn in the course?<br>
   *In this course I would like to hone both my social skills by working in a team and also my technological skills by getting my first real experience at a C language, as well as getting to know more about the Arduino and hardware in general.*
 
-## [Bardia Forooraghi](gusforoba@student.gu.se) - `On campus (hybrid first month)`
+## [Bardia Forooraghi](gusforoba@student.gu.se) - `On campus (hybrid first week)`
 ![image](https://user-images.githubusercontent.com/52662014/159355709-8ffcf100-b3cb-4929-aca4-9860c5d2fecf.png)
 - What do you like in software engineering?<br>
   *What I like best about software engineering is that it allows me to design a fantastic product without requiring a lot of hardware. Another benefit is that I am able to ponder and challenge myself more, demonstrating what a guy is capable of.*
