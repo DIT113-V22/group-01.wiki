@@ -3,6 +3,7 @@
 - Choose management
 - Complete the team presentation
 - Create project proposal
+- Start working on the initial features specification
 
 **Notes:**
 
