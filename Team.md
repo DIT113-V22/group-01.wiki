@@ -32,7 +32,7 @@
   *I like the challenge that comes with encountering concepts that I am unfamiliar with. It makes finding solutions even more fulfilling.*
 
 - What would you like to learn in the course?<br>
-  *First and foremost, I want to improve my overall programming knowledge so that I can have more confidence when approaching new problems. Furthermore I want to improve my cooperative and team-based skills using an array of software development methodologies.*
+  *First and foremost, I want to improve my overall programming knowledge so that I can have more confidence when approaching new problems. Furthermore I want to improve my cooperative and team-based skills in an array of software development methodologies.*
 
 ## Lance Janssen (gusjanssla@student.gu.se) - `Remote`
 - What do you like in software engineering?<br>
