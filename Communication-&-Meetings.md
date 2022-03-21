@@ -1,5 +1,5 @@
 ## How often you are going to meet?
-Twice a week, Thursdays and Sundays at 20:30. 
+Twice a week, Thursdays and Sundays at 20:30 with a 1.5h slot. 
 Of course, these can be adapted if necessary.
 
 ### Thursday meetings
