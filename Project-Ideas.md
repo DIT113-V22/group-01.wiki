@@ -45,3 +45,6 @@
   - Race
   - Avoid obstacles
 - Overtaking
+- Maze-solving car
+- Mini-map drawing car
+  - Uses sensor to draw where obstacles / walls are located
