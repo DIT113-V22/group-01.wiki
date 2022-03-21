@@ -15,5 +15,4 @@ Of course, these can be adapted if necessary.
 - GitHub for code reviews and discussions regarding features, tasks, etc.
 
 ## How will you try to solve conflicts?
-We bring problems up during the meetings and then we open-mindedly talk it out.
-Steps taken to solve these conflicts will be documented.
+Meetings with opposing parties discussing problems and finding solutions, allowing each person to speak their mind while being respectful and courteous.
