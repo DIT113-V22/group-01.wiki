@@ -32,7 +32,7 @@
   *In this course I would like to learn more about embedded system and how it works together with writing code. Since so far we have only been working with software and not hardware, and I do not have a great knowledge in hardware, so hopefully I expand the knowledge in both software and hardware.*
 
 ## [John Christopher Webb](guswebbjo@student.gu.se) - `On campus`
-![image](https://user-images.githubusercontent.com/52662014/159356239-3e1276d8-ca84-4cdc-8481-76ddc506560a.png)
+![image](https://user-images.githubusercontent.com/52662014/159356407-8d522577-15ee-4400-a2b8-f272e2163354.png)
 - What do you like in software engineering?<br>
   *I like the challenge that comes with encountering concepts that I am unfamiliar with. It makes finding solutions even more fulfilling.*
 
