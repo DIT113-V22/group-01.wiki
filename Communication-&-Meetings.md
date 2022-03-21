@@ -3,11 +3,11 @@ Twice a week, Thursdays and Sundays at 20:30 with a 1.5h slot.
 Of course, these can be adapted if necessary.
 
 ### Thursday meetings
-- Focus on upcoming deadlines
+- Focus on the upcoming assignments
 - Mid week progress update
 
 ### Sunday meetings
-- Focus on preparation of the monday presentations
+- Focus on the monday presentations
 - Week progress update
 
 ## Which communication channels are you going to use?
