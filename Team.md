@@ -1,40 +1,42 @@
-## Ansis Plepis (gusplean@student.gu.se)
+[🖼 Presentation](https://docs.google.com/presentation/d/1OlyS6g9M0m49buO3jZXGL0r087ofrlbw5aeoUrPFDuw/edit#slide=id.p)
+
+## Ansis Plepis (gusplean@student.gu.se) - On campus (hybrid first month)
 - What do you like in software engineering?<br>
-  *Your answer*
+  *I particularly like the diversity of topics. The program syllabus presents us with a wide range of software based solutions, such as Embedded Systems, Distributed Systems, Mobile Development, Web Development.*
 - What would you like to learn in the course?<br>
-  *Your answer*
+  *In this course I would like to hone both my social skills by working in a team and also my technological skills by getting my first real experience at a C language, as well as getting to know more about the Arduino and hardware in general.*
 
-## Bardia Forooraghi (gusforoba@student.gu.se)
-- What do you like in software engineering?<br>
-  *Your answer*
-
-- What would you like to learn in the course?<br>
-  *Your answer*
-
-## Georg Zsolnai (guszsoge@student.gu.se)
+## Bardia Forooraghi (gusforoba@student.gu.se) - On campus (hybrid first month)
 - What do you like in software engineering?<br>
   *Your answer*
 
 - What would you like to learn in the course?<br>
   *Your answer*
 
-## Ivan Vidackovic (gusvidiv@student.gu.se)
+## Georg Zsolnai (guszsoge@student.gu.se) - On campus
 - What do you like in software engineering?<br>
-  *Your answer*
+  *The freedom to create and design a solution to any problem while having the continuously being able to improve and update existing solutions. This in combination with the growing opportunities means there is a high demand for interesting jobs that will surely provide more knowledge.*
 
 - What would you like to learn in the course?<br>
-  *Your answer*
+  *I would like to learn how to connect software with hardware and to be able to provide neat software that creates a fun solution with the challenge of being a completely new domain of software engineering for me.*
 
-## John Christopher Webb (guswebbjo@student.gu.se)
+## Ivan Vidackovic (gusvidiv@student.gu.se) - On campus
 - What do you like in software engineering?<br>
-  *Your answer*
+  *Firstly, I like software engineering since it's one of the ways of expressing my creation through a software while learning new things. Secondly, I like it because it makes me understand business even better, and hopefully I can combine the tech knowledge with the economy studies from before.*
 
 - What would you like to learn in the course?<br>
-  *Your answer*
+  *In this course I would like to learn more about embedded system and how it works together with writing code. Since so far we have only been working with software and not hardware, and I do not have a great knowledge in hardware, so hopefully I expand the knowledge in both software and hardware.*
 
-## Lance Janssen (gusjanssla@student.gu.se)
+## John Christopher Webb (guswebbjo@student.gu.se) - On campus
 - What do you like in software engineering?<br>
-  *Your answer*
+  *I like the challenge that comes with encountering concepts that I am unfamiliar with. It makes finding solutions even more fulfilling.*
 
 - What would you like to learn in the course?<br>
-  *Your answer*
+  *First and foremost, I want to improve my overall programming knowledge so that I can have more confidence when approaching new problems. Furthermore I want to improve my cooperative and team-based skills using an array of software development methodologies.*
+
+## Lance Janssen (gusjanssla@student.gu.se) - Remote
+- What do you like in software engineering?<br>
+  *I like the creativity of making tools and cool projects out of nothing.*
+
+- What would you like to learn in the course?<br>
+  *I would love to learn how to use sensors and actors to make a smart robot which solves real problems.*
