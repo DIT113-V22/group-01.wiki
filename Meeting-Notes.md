@@ -8,7 +8,7 @@
 
 **Given Homework:**
 
-***
+
 
 # 21.03. First contact - meeting the locals
 **Agenda:**
