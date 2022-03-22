@@ -5,11 +5,14 @@
 - How you are going to make it?
   - What kind of technology you are going to use?
 
+## Focus
+The car should be an (essential) _detail_ that makes the prototype of your business case more illustrative, **not** the focus of your prototype. If you start thinking like that then you will see that you can be very creative in what you can do.
+
 ## Technology
 - App: Android & Java
 - Car: Arduino & C++
 
-## Brainstorming Feedback
+## Brainstorming Project Ideas
 These are the ideas from the brainstorming grouped together into potential projects. The features listed are just ideas, and not concrete plans since the complexity of the features first has to be estimated. Autonomous and manual mode would be part of all these project ideas.
 
 - Path finding
@@ -34,7 +37,7 @@ These are the ideas from the brainstorming grouped together into potential proje
 - Exploration car
   - Uses the sensors to draw a 2D map of the room and the obstacles in it
   - Detects where the obstacles and walls are
-  - ❓ Probably needs to know the cars location to some degree
+  - ⚠ Probably needs to know the cars location to some degree, don't expect much
 - Maze solving car
   - Uses the sensors to follow the walls and get through a maze
   - Would need to detect when the car arrived at the finish
@@ -43,7 +46,10 @@ These are the ideas from the brainstorming grouped together into potential proje
   - Time trial
   - Drive manually against autonomous car
   - Race each other
-  - ❓ Would require a race track for the cars to follow / stay on
+  - Emulator mod for the race track
+- Drivers License Training App
+  - ✅ Got great feedback
+  - tbd
 
 ## Brainstorming (raw)
 - Stay violent
