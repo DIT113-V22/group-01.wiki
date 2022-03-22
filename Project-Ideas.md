@@ -17,7 +17,7 @@ These are the ideas from the brainstorming grouped together into potential proje
   - Multiple stations with relative positions
   - Target would be 2m radius around the station, to allow for inaccuracy
   - ❌ Not possible since the car can't know its location
-- RoboWars
+- Robo wars
   - Crushers, name of our prev project, fits great
   - A bit opposite of obstacle avoidance (Switch to hunting obstacles)
   - Would need to work out rules and how to win
