@@ -10,7 +10,7 @@
 - Car: Arduino & C++
 
 ## Brainstorming Feedback
-These are the ideas from the brainstorming grouped together into projects. The features listed are just ideas, and not concrete plans since the complexity of the features first has to be estimated. Autonomous and manual mode would be part of all these project ideas.
+These are the ideas from the brainstorming grouped together into potential projects. The features listed are just ideas, and not concrete plans since the complexity of the features first has to be estimated. Autonomous and manual mode would be part of all these project ideas.
 
 - Path finding
   - Guide, could help students find a room
