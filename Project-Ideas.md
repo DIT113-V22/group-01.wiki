@@ -5,13 +5,45 @@
 - How you are going to make it?
   - What kind of technology you are going to use?
 
-## Suggested Project Idea: Line tracking
-- Technology
-  - App: Android & Java
-  - Car: Arduino & C++
-- Features:
-  - Line tracking
-  - to be defined on Thursday
+## Technology
+- App: Android & Java
+- Car: Arduino & C++
+
+## Brainstorming Feedback
+These are the ideas from the brainstorming grouped together into projects. The features listed are just ideas, and not concrete plans since the complexity of the features first has to be estimated. Autonomous and manual mode would be part of all these project ideas.
+
+- Path finding
+  - Guide, could help students find a room
+  - Multiple stations with relative positions
+  - Target would be 2m radius around the station, to allow for inaccuracy
+  - ❌ Not possible since the car can't know its location
+- RoboWars
+  - Crushers, name of our prev project, fits great
+  - A bit opposite of obstacle avoidance (Switch to hunting obstacles)
+  - Would need to work out rules and how to win
+  - Cars just bumping into each other doesn't sound to spectacular
+  - ⚠ Comes best to live with multiple cars, thus we would need to team up with other teams
+- Line follower `(main ideas from the brainstorming)`
+  - Could work in warehouses were the lines represent tracks
+  - Automatically adapt speed to the car in front
+  - Parallel parking (for at the pickup station)
+  - Overtaking cars / intersections
+  - Emergency break voice commands which stops all cars
+  - ❌ The car doesn't have the right sensors / config for following lines
+  - ❓ Would maybe work without lines and just a track made of walls?
+- Exploration car
+  - Uses the sensors to draw a 2D map of the room and the obstacles in it
+  - Detects where the obstacles and walls are
+  - ❓ Probably needs to know the cars location to some degree
+- Maze solving car
+  - Uses the sensors to follow the walls and get through a maze
+  - Would need to detect when the car arrived at the finish
+  - ⚠ Hard to combine with other ideas so far
+- Racing
+  - Time trial
+  - Drive manually against autonomous car
+  - Race each other
+  - ❓ Would require a race track for the cars to follow / stay on
 
 ## Brainstorming (raw)
 - Stay violent
@@ -40,7 +72,6 @@
   - Parallel parking
 - Voice commands
   - Emergency brake for both modes (obstacle avoidance)
-- Mobile App or Web App
 - Time trial game
   - Race
   - Avoid obstacles
