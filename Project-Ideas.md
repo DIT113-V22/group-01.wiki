@@ -6,7 +6,7 @@
   - What kind of technology you are going to use?
 
 ## Focus
-The car should be an (essential) _detail_ that makes the prototype of your business case more illustrative, **not** the focus of your prototype. If you start thinking like that then you will see that you can be very creative in what you can do.
+The car should be an (essential) *detail* that makes the prototype of your business case more illustrative, **not** the focus of your prototype. If you start thinking like that then you will see that you can be very creative in what you can do.
 
 ## Technology
 - App: Android & Java
