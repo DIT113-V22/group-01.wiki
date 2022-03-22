@@ -2,6 +2,8 @@
 
 ***
 
+<br>
+
 ### [Ansis Plepis](gusplean@student.gu.se) - `On campus (hybrid first month)`
 |     |     |
 | --- |:--- |
