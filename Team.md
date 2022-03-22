@@ -42,4 +42,4 @@
 ### [Lance Janssen](gusjanssla@student.gu.se) - `Remote`
 |     |     |
 | --- |:--- |
-| ![image](https://user-images.githubusercontent.com/52662014/159355796-9a75f876-c3d3-43e1-9bc6-50fb2641161a.png) | **What do you like in software engineering?** <br> *I like the creativity of making tools and cool projects out of nothing.* <br><br> **What would you like to learn in the course?** <br> *I would love to learn how to use sensors and actors to make a smart robot which solves real problems. Furthermore, I cannot wait to work in a team again and practice and improve my project management skills!* |
+| ![image](https://user-images.githubusercontent.com/52662014/159355796-9a75f876-c3d3-43e1-9bc6-50fb2641161a.png) | **What do you like in software engineering?** <br> *I like the creativity of making tools and cool projects out of nothing.* <br><br> **What would you like to learn in the course?** <br> *I would love to learn how to use sensors and actors to make a smart robot which solves real problems. Furthermore, I cannot wait to work in a team again to practice and improve my project management skills!* |
