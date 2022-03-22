@@ -12,7 +12,7 @@ The car should be an (essential) _detail_ that makes the prototype of your busin
 - App: Android & Java
 - Car: Arduino & C++
 
-## Brainstorming Project Ideas
+## Brainstorming project ideas
 These are the ideas from the brainstorming grouped together into potential projects. The features listed are just ideas, and not concrete plans since the complexity of the features first has to be estimated. Autonomous and manual mode would be part of all these project ideas.
 
 - Path finding
@@ -51,7 +51,7 @@ These are the ideas from the brainstorming grouped together into potential proje
   - ✅ Got great feedback
   - tbd
 
-## Brainstorming (raw)
+## Brainstorming feature ideas
 - Stay violent
   - Crushers
   - RoboWars
