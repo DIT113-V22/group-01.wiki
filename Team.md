@@ -1,5 +1,7 @@
 [🖼 Presentation](https://docs.google.com/presentation/d/1OlyS6g9M0m49buO3jZXGL0r087ofrlbw5aeoUrPFDuw/edit#slide=id.p)
 
+***
+
 ### [Ansis Plepis](gusplean@student.gu.se) - `On campus (hybrid first month)`
 |     |     |
 | --- |:--- |
