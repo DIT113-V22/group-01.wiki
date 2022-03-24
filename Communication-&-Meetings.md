@@ -1,3 +1,7 @@
+[🖼 Presentation](https://docs.google.com/presentation/d/1OlyS6g9M0m49buO3jZXGL0r087ofrlbw5aeoUrPFDuw/edit#slide=id.p)
+
+***
+
 ## How often you are going to meet?
 We are meeting twice a week, Thursdays and Sundays at 20:30 with a 1.5h slot, on Discord with the whole team. 
 Of course, these time slots can be adapted if necessary. Additionally, everyone is free to meet up on campus and online for pair programming and additional collaboration.
