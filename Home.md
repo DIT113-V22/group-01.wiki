@@ -1,4 +1,4 @@
-A group of 6 like-minded people ready to tackle any challenge! Check out what makes each of our team members unique [here](https://github.com/DIT113-V22/group-01/wiki/4.-Team)
+A group of 6 like-minded people ready to tackle any challenge! Check out what makes each of our team members unique [here](https://github.com/DIT113-V22/group-01/wiki/5.-Team)
 
 ***
 
