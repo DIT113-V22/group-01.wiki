@@ -2,7 +2,14 @@
 
 ***
 
-<br>
+# Crushers #1
+- What we like about Software Engineering
+	…
+
+- What we would like to learn in this course
+	…
+
+## Members
 
 ### [Ansis Plepis](gusplean@student.gu.se) - `On campus (hybrid first month)`
 |     |     |
