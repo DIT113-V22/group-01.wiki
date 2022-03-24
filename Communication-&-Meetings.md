@@ -2,6 +2,8 @@
 We are meeting twice a week, Thursdays and Sundays at 20:30 with a 1.5h slot, on Discord with the whole team. 
 Of course, these time slots can be adapted if necessary. Additionally, everyone is free to meet up on campus and online for pair programming and additional collaboration.
 
+When someone cannot attend a meeting, they should let us know at least 8h in advance and send in feedback to the agenda and given homework in text format before the meeting. This way their feedback can be taken account and discussed as well during the meeting, and no one ends up with unexpected surprises.
+
 ### Thursday meetings
 - Focus on the upcoming assignments
 - Mid week progress update
