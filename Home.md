@@ -2,7 +2,7 @@ Welcome to the group-01 wiki!
 the cake is a lie
 
 # Welcome to the Crusher's Team Wiki
-A group of 6 like-minded people ready to tackle any challenge!
+A group of 6 like-minded people ready to tackle any challenge! Check out what makes each of team members unique [here](https://github.com/DIT113-V22/group-01/wiki/Team)
 
 ***
 
