@@ -58,8 +58,10 @@ I want to connect cars to the app,
 In order to allow the app to visually demonstrate scenarios.
 
 **Requirements:**
+tbd
 
 **Tasks:**
+tbd
 
 ### 3. Answer a drivers license question `(high value / low cost)`
 
