@@ -13,7 +13,7 @@ For more info on how we tackle the challenge, have a look at our [wiki](https://
 
 ### What you are going to make?
 
-Crushers is dedicated to prepare you to crush the test, the drivers license test that is. We are going to do so by providing an app which quizes you on the traffic laws, signs, and scenarios. Our app will provide you with explanations, visual illustrations, and a hands on manual driving mode to give you the full experience and prepare you like you have never before been prepared for a test.
+Crushers is dedicated to prepare you to **crush the test**, the drivers license test that is. We are going to do so by providing an app which quizes you on the traffic laws, signs, and scenarios. Our app will provide you with explanations, visual illustrations, and a hands on manual driving mode to give you the full experience and prepare you like you have never before been prepared for a test.
 
 ### Why will you make it?
 
