@@ -11,3 +11,6 @@ Herein lie the results of over weekly meetings, upcoming meetings with their age
 
 ## [Project Ideas 🤔](https://github.com/DIT113-V22/group-01/wiki/3.-Project-Ideas)
 In this section, we listed ideas for the project and features that go along with them. Emojis next to each feature are indicators for what cannot be done (❌) or comments about the ideas overall (⚠). This aims to structure and filter out ideas that may be out of scope for the project and its incorporated technologies. In the future, we plan on the Project Ideas page to be used to communicate any further ideas that pop up throughout the project and categories for SAFETY and REACH ideas
+
+## Project Goals 🥅 
+We aim to achieve a grade of 5, given our large project and enduring commitment to keep everything clear and traceable. In the end we aim to deliver a product that will effectively replace textbooks and lecture commonly associated with taking your theoretical driver's license exam and give users an interactive means of learning theory. 
