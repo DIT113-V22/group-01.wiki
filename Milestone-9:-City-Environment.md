@@ -5,3 +5,9 @@ in order to have a more real world experience while practicing the manual drivin
 [Link to Milestone](https://github.com/DIT113-V22/group-01/milestone/9)
 
 ### Requirements
+
+- The system shows a street-like environment for all applications with the car
+- The environment should be populated with street signs
+- The shall not the validate the users behavior regarding driving rules
+- The system shall allow the user to assume manual control in the given environment
+- The city environment will resemble Gothamburg
