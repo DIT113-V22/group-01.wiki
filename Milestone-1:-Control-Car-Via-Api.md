@@ -17,7 +17,7 @@ in order to reduce the scope of work when adding new car features to the app.
   - distance traveled
   - current speed
 
--The system shall allow the motors to propel the car in any given direction
+- The system shall allow the motors to propel the car in any given direction
   - linearly
   - turning
 
