@@ -14,3 +14,6 @@ In this section, we listed ideas for the project and features that go along with
 
 ## Project Goals 🥅 
 We aim to achieve a grade of 5, given our large project and enduring commitment to keep everything clear and traceable. In the end we aim to deliver a product that will effectively replace textbooks and lecture commonly associated with taking your theoretical driver's license exam and give users an interactive means of learning theory. 
+
+## Logo 🖼️ 
+![image](https://user-images.githubusercontent.com/62954053/161575744-73691372-e35c-496a-af22-9063dc8ddcbf.png)
