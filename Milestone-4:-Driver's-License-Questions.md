@@ -14,7 +14,6 @@ in order to practice for my exam.
   - The user is shown a wrong answers and an explanation of why
   - The system keeps track of wrong answers
   - The system shall display the user's final score after the quiz
-  - The system shall allow the user to set a timer
 
 Note:
 Citing the source of where we get questions
