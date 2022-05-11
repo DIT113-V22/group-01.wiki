@@ -8,6 +8,6 @@ in order to make the driving feel as realistic as possible when assuming manual 
 
 - The system shall populate the environment with virtual cars
 - The virtual cars shall drive in a pre-defined manner
-- The system shall allow users to interact with virtual cars
+- The system shall allow users to interact with virtual cars via collisions
+- The system shall allow the users to drive on any plane surface
 - Virtual cars drive according to traffic laws as much as possible (collision avoidance and right of way turns)
-- Virtual cars stop if they are off course
