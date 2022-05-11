@@ -6,11 +6,10 @@ in order to practice my newly learned skills.
 
 ### Requirements
 
-- The system shall provide a first person and a third person view of the car
 - The system shall have a dedicated practice driving mode
-- The system shall show a dashboard for controls and data
-- The practice mode shall be free of restrictions
+- The system shall show a dashboard for controls and sensor data
 - The system shall provide ability to steer by tilting the phone
 - The system shall allow the user to exit the practice session at any time
 - The system shall allow the user to spawn at multiple locations
 - The system shall provide a comforting sound of flatulence when the car crashes
+- The system shall provide buttons for indicating the direction of the vehicle
