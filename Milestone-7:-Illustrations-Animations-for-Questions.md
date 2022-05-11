@@ -8,6 +8,6 @@ in order to see effects of my chosen answer and better understand why certain tr
 
 - The system shall provide illustrations for every question
 - The system shall provide a clear outcome for every question
-  - both success and failure scenarios are shown
+  - The system shows success scenarios for the given answer
 - The system shall have pre-recorded scenarios
 - The system shall allow the user to pause and replay the scenario video
