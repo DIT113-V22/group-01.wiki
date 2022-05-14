@@ -1,3 +1,7 @@
+_Milestone Description:_ <br>
+In this description, the questions as well as where they are stored is decided as well as implemented. In the same location as where the questions are stored, the scores are stored as well after a quiz has finished. Each question stored contains categories or types of driving license questions which the user can choose from when starting a quiz. These categories are also marked when a quiz is finished, so that the system can show results based on a specific category. Questions which were marked as wrong are placed in a review category which acts as a way of seeing which questions you failed and allowing the user to review and re-take them. 
+
+_Central Use Case of the Milestone:_ <br>
 As a user,
 I want to select a category/set of questions,
 in order to easily practice questions/topics I struggle with.
@@ -6,6 +10,7 @@ in order to easily practice questions/topics I struggle with.
 
 ### Requirements
 
+Functional Requirements:
 - The system shall provide the user with a topic list and a exam mode
 - The system should store a list of categories of driving license topics
 - The system shall place incorrect questions in the Review category
