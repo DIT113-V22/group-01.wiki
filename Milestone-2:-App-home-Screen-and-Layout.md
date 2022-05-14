@@ -1,3 +1,7 @@
+_Milestone Description:_ <br>
+In this milestone, we aim to create the basic UI and layout for our amazing app! The app will have a home screen, where navigation to any screen can occur, while having a consistent color scheme throughout. The app should be openable as a user, showing the main screen where you can find a way to navigate to all over screens. This milestone does not include the specific implementation of each screen, but lays the foundation of where each screen will eventually be and how to get there.
+
+_Central Use Case of the Milestone:_ <br>
 As a stakeholder,
 I want to see the app home screen, navigation, and settings screen,
 in order to get a look and feel of how the app will be put together and used.
