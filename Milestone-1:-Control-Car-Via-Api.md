@@ -1,3 +1,7 @@
+_Milestone Description:_ <br>
+Covered in this milestone is the initial creation of the smartcar, giving the developer as well as the user access to all the features that are connected to the car. The car itself will be connected via MQTT, leading to the creation of topics where the car can receive and send data via localhost or the internet. Along with these changes, there are going to be tests to accompany these first implementations on the car; testing each sensor's activity when an MQTT message has been sent through the terminal (we arent expected to have an android app at this point so terminal mqtt messages suffice)
+
+_Central Use Case of the Milestone:_ <br>
 As a developer,
 I want to control the cars remotely via an api,
 in order to reduce the scope of work when adding new car features to the app.
