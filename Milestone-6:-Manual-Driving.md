@@ -1,3 +1,7 @@
+_Milestone Description:_ <br>
+Milestone 6 deals specifically with the manual driving, extending the functionality given in Milestone 3, so that the user has a better control and overview of the car and its many sensors. The dedicated screen for driving will contain an improved dashboard as well surrounding UI to explain each of the controls and offer a better view of the sensor data. This is paired with sounds that are played upon opening the driving screen (regardless of its connection to the car) and when a collision occurs.
+
+_Central Use Case of the Milestone:_ <br>
 As a user,
 I want to be able to drive freely,
 in order to practice my newly learned skills.
@@ -6,6 +10,7 @@ in order to practice my newly learned skills.
 
 ### Requirements
 
+Functional Requirements
 - The system shall have a dedicated practice driving mode
 - The system shall show a dashboard for controls and sensor data
 - The system shall provide ability to steer by tilting the phone
