@@ -21,5 +21,12 @@ Non-Functional Requirements
 - The home screen shall be clear, showing all parts of the system and how to get to them
 - Navigation through the app should be consistent, where the main screen should be accessible within 2 clicks.
 
+Features:
+- [#9 Add home screen to app](https://github.com/DIT113-V22/group-01/issues/9)
+- [#10 Add navigation to the app](https://github.com/DIT113-V22/group-01/issues/9)
+- [#11 Add colors to the app](https://github.com/DIT113-V22/group-01/issues/9)
+- [#12 Add about us screen to the app](https://github.com/DIT113-V22/group-01/issues/9)
+- [#13 Allow connecting car to the app](https://github.com/DIT113-V22/group-01/issues/9)
+
 
 
