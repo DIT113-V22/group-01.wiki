@@ -16,3 +16,7 @@ Functional Requirements
 - The system shall allow users to interact with virtual cars via collisions
 - The system shall allow the users to drive on any plane surface
 - Virtual cars drive according to traffic laws as much as possible (collision avoidance and right of way turns)
+
+Features:
+- [#82 Add Unit Tests for Quiz Logic](https://github.com/DIT113-V22/group-01/issues/82)
+- [#46 Set the car's spawn location in the emulator](https://github.com/DIT113-V22/group-01/issues/46) -- won't fix
