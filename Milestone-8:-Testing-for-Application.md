@@ -14,3 +14,7 @@ So that I do not run into bugs when using the application
 - The system shall contain explanations for said tests
 - The system shall implement said tests to demonstrate the UI's robustness
 - The system shall allow developers to see what elements are tested
+
+Features:
+- [#71 Tests for the Practice Theory Screen/ QuizQuestion Screen](https://github.com/DIT113-V22/group-01/issues/71)
+- [#72 Update the wiki](https://github.com/DIT113-V22/group-01/issues/72)
