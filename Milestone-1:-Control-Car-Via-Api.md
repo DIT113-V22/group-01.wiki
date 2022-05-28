@@ -31,3 +31,4 @@ Features List
 - [#6 Add emergency stop to the car](https://github.com/DIT113-V22/group-01/issues/6)
 - [#7 Add steering to the car](https://github.com/DIT113-V22/group-01/issues/7)
 - [#8 Add acceleration/deceleration to the car](https://github.com/DIT113-V22/group-01/issues/8)
+- [#20 Add a test environment](https://github.com/DIT113-V22/group-01/issues/20)
