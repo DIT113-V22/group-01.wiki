@@ -20,5 +20,7 @@ Functional Requirements
 - The system shall provide buttons for indicating the direction of the vehicle
 
 Features:
-- [#42 Implement the quiz timer](https://github.com/DIT113-V22/group-01/issues/42)
-- [#42 Implement the quiz timer](https://github.com/DIT113-V22/group-01/issues/42)
+- [#42 Add controls to practice driving screen](https://github.com/DIT113-V22/group-01/issues/42)
+- [#43 Add dashboard to practice driving screen](https://github.com/DIT113-V22/group-01/issues/43)
+- [#44 Add sounds to practice driving screen](https://github.com/DIT113-V22/group-01/issues/44)
+- [#45 Add optional tilting for steering](https://github.com/DIT113-V22/group-01/issues/45)
