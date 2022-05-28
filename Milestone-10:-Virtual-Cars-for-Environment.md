@@ -23,5 +23,4 @@ Features:
 - [#82 Add Unit Tests for Quiz Logic](https://github.com/DIT113-V22/group-01/issues/82)
 - [#83 Update wiki](https://github.com/DIT113-V22/group-01/issues/83)
 - [#84 Add bug fixes](https://github.com/DIT113-V22/group-01/issues/84)
-- [#82 Add Unit Tests for Quiz Logic](https://github.com/DIT113-V22/group-01/issues/82)
 - [#46 Set the car's spawn location in the emulator](https://github.com/DIT113-V22/group-01/issues/46) -- won't fix
