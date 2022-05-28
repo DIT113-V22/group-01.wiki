@@ -17,3 +17,7 @@ Functional Requirements:
 - The system shall display all the calculated data of the car
 - The system shall allow the user to assume control of the car with a minimal UI
 - The system shall display a video feed from the car's camera
+
+Features:
+[Add simple car controls and display data](https://github.com/DIT113-V22/group-01/issues/14)
+[Add simple car controls and display data](https://github.com/DIT113-V22/group-01/issues/14)
