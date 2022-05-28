@@ -18,10 +18,10 @@ Functional Requirements
 - Virtual cars drive according to traffic laws as much as possible (collision avoidance and right of way turns)
 
 Features:
-- [#80 Add joystick for controlling the car](https://github.com/DIT113-V22/group-01/issues/71)
-- [#81 Add virtual cars to city environment](https://github.com/DIT113-V22/group-01/issues/71)
+- [#80 Add joystick for controlling the car](https://github.com/DIT113-V22/group-01/issues/80)
+- [#81 Add virtual cars to city environment](https://github.com/DIT113-V22/group-01/issues/81)
 - [#82 Add Unit Tests for Quiz Logic](https://github.com/DIT113-V22/group-01/issues/82)
-- [#83 Update wiki](https://github.com/DIT113-V22/group-01/issues/71)
-- [#84 Add bug fixes](https://github.com/DIT113-V22/group-01/issues/71)
+- [#83 Update wiki](https://github.com/DIT113-V22/group-01/issues/83)
+- [#84 Add bug fixes](https://github.com/DIT113-V22/group-01/issues/84)
 - [#82 Add Unit Tests for Quiz Logic](https://github.com/DIT113-V22/group-01/issues/82)
 - [#46 Set the car's spawn location in the emulator](https://github.com/DIT113-V22/group-01/issues/46) -- won't fix
