@@ -23,10 +23,10 @@ Non-Functional Requirements
 
 Features:
 - [#9 Add home screen to app](https://github.com/DIT113-V22/group-01/issues/9)
-- [#10 Add navigation to the app](https://github.com/DIT113-V22/group-01/issues/9)
-- [#11 Add colors to the app](https://github.com/DIT113-V22/group-01/issues/9)
-- [#12 Add about us screen to the app](https://github.com/DIT113-V22/group-01/issues/9)
-- [#13 Allow connecting car to the app](https://github.com/DIT113-V22/group-01/issues/9)
+- [#10 Add navigation to the app](https://github.com/DIT113-V22/group-01/issues/10)
+- [#11 Add colors to the app](https://github.com/DIT113-V22/group-01/issues/11)
+- [#12 Add about us screen to the app](https://github.com/DIT113-V22/group-01/issues/12)
+- [#13 Allow connecting car to the app](https://github.com/DIT113-V22/group-01/issues/13)
 
 
 
