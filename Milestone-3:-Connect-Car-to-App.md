@@ -19,5 +19,6 @@ Functional Requirements:
 - The system shall display a video feed from the car's camera
 
 Features:
-[Add simple car controls and display data](https://github.com/DIT113-V22/group-01/issues/14)
-[Add simple car controls and display data](https://github.com/DIT113-V22/group-01/issues/14)
+- [#14 Add simple car controls and display data](https://github.com/DIT113-V22/group-01/issues/14)
+- [#15 Display the car's sensor data](https://github.com/DIT113-V22/group-01/issues/15)
+- [#16 Display the car's camera view](https://github.com/DIT113-V22/group-01/issues/16)
