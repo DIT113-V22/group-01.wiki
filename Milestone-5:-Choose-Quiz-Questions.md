@@ -24,4 +24,5 @@ Functional Requirements:
 
 Features:
 - [#38 Create quiz set UI](https://github.com/DIT113-V22/group-01/issues/38)
-- [#38 Create quiz set UI](https://github.com/DIT113-V22/group-01/issues/38)
+- [#39 Update the quiz state](https://github.com/DIT113-V22/group-01/issues/39)
+- [#39 Update the quiz state](https://github.com/DIT113-V22/group-01/issues/39)
