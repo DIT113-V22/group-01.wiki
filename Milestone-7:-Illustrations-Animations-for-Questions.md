@@ -16,3 +16,8 @@ Functional Requirements:
   - The system shows success scenarios for the given answer
 - The system shall have pre-recorded scenarios
 - The system shall allow the user to pause and replay the scenario video
+
+Features:
+- [#67 Create and add scenario animations](https://github.com/DIT113-V22/group-01/issues/67)
+- [#68 Create and add question illustrations](https://github.com/DIT113-V22/group-01/issues/68)
+- [#69 Control animation playback](https://github.com/DIT113-V22/group-01/issues/69)
