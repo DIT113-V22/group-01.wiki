@@ -21,3 +21,7 @@ Functional Requirements:
 - The exam mode should be a quiz containing all topics, where time and question count are locked
 - The system shall remove questions from the Review category after being answered correctly twice
 - The system shall show category specific results
+
+Features:
+- [#38 Create quiz set UI](https://github.com/DIT113-V22/group-01/issues/38)
+- [#38 Create quiz set UI](https://github.com/DIT113-V22/group-01/issues/38)
