@@ -24,4 +24,10 @@ Non-Functional Requirements
 - The sdk (Facade) is fully tested 
 - The api implementation is fully tested
 
-
+Features List
+- [#3 Create MQTT topic specification](https://github.com/DIT113-V22/group-01/issues/3)
+- [#4 Initialize sensors and publish their data](https://github.com/DIT113-V22/group-01/issues/4)
+- [#5 Add blinkers to the car](https://github.com/DIT113-V22/group-01/issues/5)
+- [#6 Add emergency stop to the car](https://github.com/DIT113-V22/group-01/issues/6)
+- [#7 Add steering to the car](https://github.com/DIT113-V22/group-01/issues/7)
+- [#8 Add acceleration/deceleration to the car](https://github.com/DIT113-V22/group-01/issues/8)
