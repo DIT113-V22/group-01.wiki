@@ -20,3 +20,6 @@ Functional Requirments
 
 Non-Functional Requirments
 - The city environment's details should be correctly lit, so that they are visible at all angles 
+
+Features:
+- [#70 Create city environment](https://github.com/DIT113-V22/group-01/issues/70)
