@@ -25,4 +25,6 @@ Functional Requirements:
 Features:
 - [#38 Create quiz set UI](https://github.com/DIT113-V22/group-01/issues/38)
 - [#39 Update the quiz state](https://github.com/DIT113-V22/group-01/issues/39)
-- [#39 Update the quiz state](https://github.com/DIT113-V22/group-01/issues/39)
+- [#40 Add review category management](https://github.com/DIT113-V22/group-01/issues/40)
+- [#41 Implement the quiz timer](https://github.com/DIT113-V22/group-01/issues/41)
+- [#65 Clean up quiz UI](https://github.com/DIT113-V22/group-01/issues/65)
