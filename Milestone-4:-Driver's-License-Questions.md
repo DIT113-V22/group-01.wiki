@@ -25,5 +25,12 @@ Functional Requirements:
 Non-Functional Requirements:
 - The quiz modes should be found within 3 clicks from the home screen
 
+Features:
+- [#33 Define the Quiz Data Model](https://github.com/DIT113-V22/group-01/issues/33)
+- [#34 Implement quiz state management](https://github.com/DIT113-V22/group-01/issues/34)
+- [#35 Gather quiz questions](https://github.com/DIT113-V22/group-01/issues/35)
+- [#36 Update theory section](https://github.com/DIT113-V22/group-01/issues/36)
+- [#37 Create Quiz UI](https://github.com/DIT113-V22/group-01/issues/37)
+
 Note:
 Citing the source of where we get questions
