@@ -18,3 +18,7 @@ Functional Requirements
 - The system shall allow the user to spawn at multiple locations
 - The system shall provide a comforting sound of flatulence when the car crashes
 - The system shall provide buttons for indicating the direction of the vehicle
+
+Features:
+- [#42 Implement the quiz timer](https://github.com/DIT113-V22/group-01/issues/42)
+- [#42 Implement the quiz timer](https://github.com/DIT113-V22/group-01/issues/42)
